@@ -106,7 +106,7 @@ PyMines/
 
 - **Nome**: Matheus Nogueira Russo
 - **Curso**: Tecnologia em Sistemas de Computação
-- **Instituição**: UFF (Universidade Federal Fluminense)
+- **Instituição**: Cederj / UFF (Universidade Federal Fluminense)
 ---
 
 ## Licença
